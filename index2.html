@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nosso Cantinho💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Nosso Cantinho para Lembranças 💖</h1>
+<div class="container">
+    <button class="btn" onclick="toggleContent('first')">Primeiro Encontro</button>
+    <button class="btn" onclick="toggleContent('happy')">Momentos Felizes</button>
+    <button class="btn" onclick="toggleContent('messages')">Mensagens e Lembranças</button>
+    <button class="btn" onclick="toggleContent('surprise')">Surpresa</button>
+
+    <!-- Seções escondidas -->
+    <div class="hidden-content" id="first">
+        <h2>Nosso Primeiro Encontro</h2>
+        <p>Texto romântico aqui...</p>
+        <img src="fotinhas/primeiromomento.jpg" alt="Primeiro Encontro">
+    </div>
+
+    <div class="hidden-content" id="happy">
+        <h2>Momentos Felizes</h2>
+        <p>Texto romântico aqui...</p>
+        <img src="fotinhas/momentos/eh.png" alt="Momentos Felizes">
+    </div>
+
+    <div class="hidden-content" id="messages">
+        <h2>Mensagens e Lembranças</h2>
+        <p>Texto romântico aqui...</p>
+        <img src="fotinhas/momentos/bolinho.png" alt="Mensagens Especiais">
+    </div>
+
+    <div class="hidden-content" id="surprise">
+        <h2>Surpresa Especial 🎉</h2>
+        <p>Texto romântico aqui...</p>
+        <img src="fotinhas/momentos/crocs.png" alt="Surpresa Especial">
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
